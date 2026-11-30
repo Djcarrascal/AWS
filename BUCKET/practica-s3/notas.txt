@@ -1,0 +1,2 @@
+Este es un ejercicio de prueba llamano notas.txt para subir archivos a un bucket S3.
+Esta es una segunda línea de texto para verificar el versionado de archivos.
